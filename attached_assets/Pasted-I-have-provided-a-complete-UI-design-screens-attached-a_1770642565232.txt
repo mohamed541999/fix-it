@@ -1,0 +1,97 @@
+I have provided a complete UI design (screens attached as images).
+
+The project is a Technician Booking web platform (similar to HandyHelper / TechBooking).
+
+Your task:
+Build a complete frontend web application using React that matches the provided UI exactly.
+
+Tech stack:
+- React (functional components + hooks)
+- React Router for navigation
+- Vite or Create React App (choose one and configure it properly)
+- Tailwind CSS (preferred) OR CSS Modules (choose ONE and stay consistent)
+
+General requirements:
+- Clean code and professional folder structure
+- Reusable components
+- Responsive design (desktop, tablet, mobile)
+- Pixel-close match to the UI (colors, spacing, layout, typography)
+- No unnecessary libraries
+- Meaningful component, variable, and file names
+- Minimal comments (only where helpful)
+
+Pages to implement:
+1. Login Page
+   - Customer / Technician toggle
+   - Email & password fields
+   - Forgot password link
+   - Remember me checkbox
+   - Social login buttons (UI only, no real auth)
+
+2. Forgot Password Page
+   - Email input
+   - Send reset link button
+   - Back to login navigation
+
+3. Update Password Page
+   - New password & confirm password
+   - Password strength indicator (UI logic only)
+   - Show/hide password toggle
+
+4. Register Page
+   - User type selection (Customer / Technician)
+   - Personal information form
+   - Terms & Privacy checkbox
+   - Create account button
+
+5. Customer Dashboard
+   - Sidebar navigation (Dashboard, My Bookings, Profile, Support)
+   - Active bookings list
+   - Booking cards with status (In Progress / Scheduled)
+   - Recent history section
+   - Filter and sort UI
+
+6. Technician Profile Page
+   - Profile header with rating, experience, success rate
+   - About section
+   - Specialties tags
+   - Previous work gallery
+   - Customer reviews section
+   - Book service button (UI only)
+
+Behavior & logic:
+- Use mock/dummy data (no backend)
+- Prepare structure to connect APIs later
+- Use local state for forms and UI interactions
+- Handle empty states and loading placeholders
+- Basic form validation (required fields only)
+
+Project structure example:
+- src/
+  - components/
+  - pages/
+  - layouts/
+  - data/
+  - assets/
+  - routes/
+  - styles/
+
+Routing:
+- Use React Router
+- Each screen should have its own route
+- Shared layout for navbar / sidebar where applicable
+
+Accessibility & UX:
+- Use semantic HTML
+- Proper button and input behavior
+- Focus states
+- Clear hover states
+
+Important:
+If any detail is missing from the UI images, make a reasonable frontend decision and keep it consistent across the app.
+
+Deliverables:
+- Full React project
+- Ready to run without errors
+- Clean, readable, maintainable code
+- Brief explanation of the folder structure at the end
