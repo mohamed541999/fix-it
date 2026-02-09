@@ -9,8 +9,8 @@ import LoginPage from "@/pages/auth/login";
 import RegisterPage from "@/pages/auth/register";
 import ForgotPasswordPage from "@/pages/auth/forgot-password";
 import UpdatePasswordPage from "@/pages/auth/update-password";
-import DashboardPage from "@/pages/dashboard";
-import TechnicianProfilePage from "@/pages/technician-profile";
+import DashboardPage from "./pages/dashboard";
+import TechnicianProfilePage from "./pages/technician-profile";
 
 function Router() {
   return (
